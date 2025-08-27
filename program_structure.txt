@@ -1,0 +1,5 @@
+user_profile_recommendation/
+├── data/              # 原始数据
+├── src/               # 代码文件
+├── README.md          # 项目说明
+└── requirements.txt   # 依赖包
